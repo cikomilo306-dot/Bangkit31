@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Usulan Soekarno - Pancasila 1 Juni 1945</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Google Sans', Arial, sans-serif;
+      background: #212121;
+      overflow: hidden;
+    }
+    .slide {
+      display: none;
+      height: 100vh;
+      width: 100vw;
+      color: #fff;
+      text-align: center;
+      box-sizing: border-box;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      position: absolute;
+      left: 0; top: 0;
+      padding: 0;
+      transition: opacity 0.8s cubic-bezier(.66,0,.34,1);
+      opacity: 0;
+      z-index: 1;
+    }
+    .slide.active {
+      display: flex;
+      opacity: 1;
+      z-index: 2;
+      animation: fadeIn 1s;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+    .slide-card {
+      background: rgba(30,30,35,0.88);
+      border-radius: 25px;
+      box-shadow: 0 8px 36px rgba(0,0,0,0.18);
+      max-width: 650px;
+      margin: 40px auto 0 auto;
+      padding: 32px 24px 24px 24px;
+      position: relative;
+      display: inline-block;
+    }
+    .slide img {
+      max-width: 95%;
+      width: 380px;
+      margin: 18px 0 8px 0;
+      border-radius: 18px;
+      box-shadow: 0 2px 18px rgba(0,0,0,0.12);
+    }
+    h1, h2, h3 {
+      font-weight: 700;
+      letter-spacing: -.5px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: 2.2em;
+      margin-bottom: 7px;
+    }
+    h2 {
+      font-size: 1.35em;
+    }
+    p, ul, ol {
+      font-size: 1.1em;
+      line-height: 1.6;
+      margin-bottom: 16px;
+    }
+    ul, ol {
+      text-align: left;
+      display: inline-block;
+      margin: 0 auto 18px auto;
+      padding-left: 20px;
+    }
+    .controls {
+      position: fixed;
+      bottom: 30px;
+      width: 100vw;
+      text-align: center;
+      z-index: 99;
+    }
+    button {
+      padding: 12px 36px;
+      margin: 0 14px;
+      border: none;
+      border-radius: 24px;
+      cursor: pointer;
+      background: linear-gradient(90deg,#7f53ac,#657ced);
+      color: #fff;
+      font-size: 1.1em;
+      font-weight: bold;
+      box-shadow: 0 2px 10px rgba(127,83,172,0.15);
+      transition: background .2s;
+    }
+    button:hover {
+      background: linear-gradient(90deg,#657ced,#7f53ac);
+    }
+    footer {
+      position: fixed;
+      bottom: 0;
+      right: 0;
+      padding: 10px 22px;
+      font-size: 14px;
+      background: rgba(0,0,0,0.4);
+      color: #fff;
+      border-top-left-radius: 11px;
+      letter-spacing: 1px;
+      box-shadow: 0 -2px 10px rgba(0,0,0,0.09);
+      z-index: 999;
+    }
+    @media only screen and (max-width: 600px) {
+      .slide-card { max-width: 98vw; padding: 16px 7vw; }
+      .slide img { width: 95vw; }
+      button { padding: 10px 18px; font-size: 1em; margin: 0 6px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Slide 1 -->
+  <div class="slide active" style="background: linear-gradient(120deg, #ff512f 0%, #dd2476 100%);">
+    <div class="slide-card">
+      <h1>Usulan Soekarno (Pancasila 1 Juni 1945)</h1>
+      <h2>Sidang BPUPKI</h2>
+      <img src="https://i.imgur.com/7yD2rEz.jpg" alt="Soekarno berpidato sidang BPUPKI">
+    </div>
+  </div>
+  <!-- Slide 2 -->
+  <div class="slide" style="background: linear-gradient(120deg, #36d1dc 0%, #5b86e5 100%);">
+    <div class="slide-card">
+      <h2>Latar Belakang</h2>
+      <img src="https://i.imgur.com/R1TxwGv.jpg" alt="Sidang BPUPKI 1945">
+      <p>Sidang BPUPKI (29 Mei – 1 Juni 1945) membahas dasar negara Indonesia.<br>
+      Pada 1 Juni 1945, Ir. Soekarno menyampaikan usulan dasar negara yang kemudian dikenal sebagai Pancasila.</p>
+    </div>
+  </div>
+  <!-- Slide 3 -->
+  <div class="slide" style="background: linear-gradient(120deg, #11998e 0%, #38ef7d 100%);">
+    <div class="slide-card">
+      <h2>Isi Usulan Soekarno</h2>
+      <ol>
+        <li>Kebangsaan Indonesia</li>
+        <li>Internasionalisme (Perikemanusiaan)</li>
+        <li>Mufakat/Demokrasi</li>
+        <li>Kesejahteraan Sosial</li>
+        <li>Ketuhanan yang Berkebudayaan</li>
+      </ol>
+    </div>
+  </div>
+  <!-- Slide 4 -->
+  <div class="slide" style="background: linear-gradient(120deg, #ff9966 0%, #ff5e62 100%);">
+    <div class="slide-card">
+      <h2>Kelebihan Usulan Soekarno</h2>
+      <ul>
+        <li>Menyatukan bangsa yang beragam.</li>
+        <li>Menekankan musyawarah dan demokrasi.</li>
+        <li>Memuat nilai universal: kemanusiaan, keadilan, ketuhanan.</li>
+        <li>Konsep terbuka dan bisa berkembang sesuai zaman.</li>
+      </ul>
+    </div>
+  </div>
+  <!-- Slide 5 -->
+  <div class="slide" style="background: linear-gradient(120deg, #8360c3 0%, #2ebf91 100%);">
+    <div class="slide-card">
+      <h2>Kelemahan Usulan Soekarno</h2>
+      <ul>
+        <li>Rumusan masih umum dan belum terperinci.</li>
+        <li>Beberapa istilah sulit dipahami masyarakat saat itu.</li>
+        <li>Menimbulkan perdebatan, misalnya pada sila ketuhanan.</li>
+        <li>Membutuhkan penyempurnaan (disempurnakan menjadi Piagam Jakarta & Pancasila 18 Agustus 1945).</li>
+      </ul>
+      <p>Ilustrasi diskusi dan perdebatan sidang.</p>
+    </div>
+  </div>
+  <!-- Slide 6 -->
+  <div class="slide" style="background: linear-gradient(120deg, #0f2027 0%, #203a43 60%, #2c5364 100%);">
+    <div class="slide-card">
+      <h2>Peta Konsep</h2>
+      <p>Bagan: Usulan Soekarno 1 Juni 1945 → 5 Sila Pancasila → Kelebihan dan Kelemahan → Penyempurnaan jadi Pancasila final.</p>
+    </div>
+  </div>
+  <!-- Slide 7 -->
+  <div class="slide" style="background: linear-gradient(120deg, #56ccf2 0%, #2f80ed 100%);">
+    <div class="slide-card">
+      <h2>Kesimpulan</h2>
+      <p>Usulan Soekarno pada 1 Juni 1945 menjadi tonggak lahirnya Pancasila.<br>
+      Meski memiliki kelemahan, usulan ini menjadi dasar pemikiran pembentukan dasar negara.<br>
+      Pancasila final yang digunakan saat ini tetap berakar dari gagasan Soekarno.</p>
+      <h3>Kontak: cikomilo306@gmail.com</h3>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button onclick="prevSlide()">⬅ Prev</button>
+    <button onclick="nextSlide()">Next ➡</button>
+  </div>
+
+  <footer>
+    © 2025 X TKL A
+  </footer>
+
+  <script>
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+    function showSlide(index) {
+      slides.forEach(slide => {
+        slide.classList.remove('active');
+      });
+      slides[index].classList.add('active');
+    }
+    function nextSlide() {
+      currentSlide = (currentSlide + 1) % slides.length;
+      showSlide(currentSlide);
+    }
+    function prevSlide() {
+      currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+      showSlide(currentSlide);
+    }
+    document.addEventListener("keydown", e => {
+      if (e.key === "ArrowRight") nextSlide();
+      if (e.key === "ArrowLeft") prevSlide();
+    });
+    showSlide(currentSlide);
+  </script>
+</body>
+</html>
